@@ -1,6 +1,6 @@
 **Meteen Rotterdam**
 
-```c#
+```java
 Coffee coffee = new Coffee()
 if (coffee.Empty)
 {
